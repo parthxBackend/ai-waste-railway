@@ -1,0 +1,4 @@
+
+keras==3.12.4
+numpy
+Pillow

@@ -1,4 +1,8 @@
 
-keras==3.12.4
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
 numpy
-Pillow
+torch
